@@ -1,0 +1,28 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build",
+            "type": "shell",
+            "command": "xcodebuild",
+            "args": [
+                "-project",
+                "FocusShield.xcodeproj",
+                "-scheme",
+                "FocusShield",
+                "-sdk",
+                "iphonesimulator",
+                "-configuration",
+                "Debug"
+            ],
+            "group": "build",
+            "presentation": {
+                "echo": true,
+                "reveal": "silent",
+                "focus": false,
+                "panel": "shared"
+            },
+            "problemMatcher": "$gcc"
+        }
+    ]
+}
